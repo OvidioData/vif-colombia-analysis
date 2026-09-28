@@ -208,6 +208,8 @@ __marimo__/
 
 # Datos crudos (dataset pesado, se descarga por separado)
 data/raw/*.csv
+data/processed/*.csv
+
 
 # Outputs generados (se reproducen con el codigo)
 outputs/figures/*.png
